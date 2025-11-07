@@ -1,0 +1,19 @@
+body{
+    background-color: #222;
+    font-family: 'Times New Roman', Times, serif;
+    
+}
+
+#lightBulb{
+    display:block;
+    margin: 20px auto;
+    width: 200px;
+    height: 200px;
+}
+
+#toggleButton{
+    padding: 10px;
+    font-size: 16px;
+}
+
+
